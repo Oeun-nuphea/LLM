@@ -1,0 +1,4 @@
+# Ignore fine-tuned model directory
+fine_tuned_model/
+# Ignore Python virtual environment
+venv/
